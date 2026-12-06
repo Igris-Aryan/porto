@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/aryan-portfolio.zip",
+      "destination": "/aryan-portfolio.zip"
+    },
+    {
+      "source": "/portfolio-dist.zip",
+      "destination": "/portfolio-dist.zip"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

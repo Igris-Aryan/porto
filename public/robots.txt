@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aryankaushal.dev/sitemap.xml
